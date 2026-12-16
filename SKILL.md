@@ -1,5 +1,5 @@
 ---
-name: ai-battle-video-prompt-engineering
+name: ai-battle-video-skill
 description: 当用户需要编写或改写 AI 战斗短视频提示词（分镜脚本、逐段提示词、首尾帧提示、负面词）时使用，题材覆盖暗黑仙侠、废土修仙、东方玄幻、武侠史诗，时长 6-30 秒，形态含双人对决、单人清场、群战与主题大招。不用于非战斗剧情、写实纪录片、真实人物影像或纯静态出图。
 ---
 
